@@ -1,0 +1,51 @@
+/*
+ * File: css/login-modern.css
+ * Styling kustom untuk form login modern (Bootstrap 5)
+ */
+
+html,
+body {
+  height: 100%;
+  /* Mengganti warna latar belakang yang lebih halus */
+  background-color: #f8f9fa; /* Light Gray/Off-white */
+}
+
+.form-login-modern {
+  /* Batasi lebar form agar fokus di tengah */
+  max-width: 600px;
+  width: 75%;
+
+  /* Memastikan form tidak terpotong pada layar yang sangat kecil */
+  padding: 15px;
+  margin: auto;
+}
+
+/* Mengatur ulang style input agar lebih modern dan bersih */
+.form-floating label {
+  padding-left: 10px;
+  color: #6c757d; /* Warna teks label abu-abu */
+}
+
+.form-floating .form-control {
+  height: calc(3.5rem + 2px);
+  padding: 1rem 0.75rem;
+}
+
+/* Mengatur ukuran tombol */
+.btn-lg {
+  padding: 0.75rem 1.25rem;
+  font-size: 1.1rem;
+  border-radius: 0.5rem;
+}
+
+/* Mengatur posisi ikon/gambar agar tetap di tengah */
+.mb-4 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Mengatur container agar form berada di tengah vertikal dan horizontal */
+.container {
+  height: 100vh; /* Viewport height */
+}

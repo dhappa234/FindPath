@@ -1,0 +1,177 @@
+/*
+ * File: assets/css/style.css
+ * Styling kustom modern untuk ExpertSystem
+ * Palet Warna:
+ *   - Background: #F8F8F8
+ *   - Primary: #5068A9
+ *   - Secondary: #86A6DF
+ *   - Dark: #324E7B
+ */
+
+/* === General Styling === */
+body {
+  background-color: #f8f8f8; /* Warna latar belakang utama */
+  color: #324e7b; /* Warna teks utama */
+  font-family: "Raleway", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  color: #324e7b;
+}
+
+/* === Navbar Styling === */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Gaya untuk navbar saat di-scroll */
+.navbar.scrolled {
+  max-width: 1200px; /* Sesuaikan dengan lebar yang Anda inginkan */
+  margin: 15px auto;
+  border-radius: 0.5rem; /* Membuat sudut melengkung */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #324e7b !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #5068a9 !important;
+}
+
+/* === Card Styling === */
+.card {
+  border: none;
+  border-radius: 0.75rem; /* Sudut lebih bulat */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(50, 78, 123, 0.15);
+}
+
+.card-header {
+  background-color: #324e7b;
+  color: #f8f8f8;
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+  border-bottom: 0;
+  font-weight: 600;
+}
+
+/* === Button Styling === */
+.btn {
+  border-radius: 0.5rem;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary,
+.btn-info {
+  background-color: #5068a9;
+  border-color: #5068a9;
+}
+
+.btn-primary:hover,
+.btn-info:hover {
+  background-color: #324e7b;
+  border-color: #324e7b;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: #5068a9; /* Mengganti warna hijau */
+  border-color: #5068a9;
+}
+
+.btn-success:hover {
+  background-color: #324e7b;
+  border-color: #324e7b;
+}
+
+/* === Alert Styling === */
+.alert-success {
+  background-color: #eaf1fb;
+  color: #324e7b;
+  border-color: #86a6df;
+}
+
+.alert-success h2,
+.alert-success strong {
+  color: #324e7b !important;
+}
+
+.alert-danger {
+  background-color: #fbeaea;
+  color: #7b3232;
+  border-color: #df8686;
+}
+
+/* === Carousel Styling === */
+#heroCarousel {
+  /* Menambahkan jarak bawah agar tidak menempel dengan konten selanjutnya */
+  margin-bottom: 5rem;
+}
+
+.carousel-item {
+  height: 90vh; /* Mengatur tinggi item carousel */
+  min-height: 350px;
+  background: no-repeat center center scroll;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  position: relative;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Overlay gelap */
+}
+
+.carousel-caption {
+  bottom: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  color: #fff; /* Warna teks putih untuk kontras yang lebih baik */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Efek shadow untuk teks */
+  transition: all 0.3s ease; /* Transisi untuk efek hover */
+
+  border-radius: 20px;
+  margin: 10% 0 10%; /* Agar tidak terlalu mepet ke sisi layar */
+}
+
+/* Styling untuk login-user.php */
+.min-vh-100 {
+  min-height: 100vh;
+}
+.bg-login {
+  background-color: #5068a9;
+}
