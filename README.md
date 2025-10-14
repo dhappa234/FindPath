@@ -21,3 +21,6 @@ admin1 - pakar123
 
 # login -> user/mhs
 [ lihat di database ]
+
+# Tambahan di user
+user tambahkan dashboard, hasil rekomendasi/Riwayat, Artikel
