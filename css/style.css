@@ -168,6 +168,72 @@ h6 {
   margin: 10% 0 10%; /* Agar tidak terlalu mepet ke sisi layar */
 }
 
+/* === New Landing Hero & Features === */
+.hero-landing {
+  position: relative;
+  min-height: 76vh;
+  display: flex;
+  align-items: center;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: saturate(0.95) contrast(1) brightness(0.6);
+  z-index: 0;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(50,78,123,0.45) 0%, rgba(50,78,123,0.6) 100%);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 4rem 1rem;
+}
+.hero-content .display-4 {
+  text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+.hero-cta .btn {
+  padding: 0.9rem 1.6rem;
+  font-size: 1.05rem;
+  border-radius: 0.6rem;
+}
+.hero-trust {
+  color: rgba(255,255,255,0.9);
+}
+
+.features .feature-card { 
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.features .feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(50,78,123,0.08);
+}
+.feature-icon {
+  font-size: 2.2rem;
+}
+
+/* Testimonials */
+.testimonials .testimonial-item {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* small opacity helper */
+.opacity-85 { opacity: 0.85; }
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+  .hero-content { padding: 2.5rem 1rem; }
+  .hero-content .display-4 { font-size: 1.6rem; }
+  .hero-cta .btn { display: block; width: 100%; margin-bottom: .5rem; }
+  .hero-trust { flex-direction: column; gap: .25rem; }
+}
+
 /* Styling untuk login-user.php */
 .min-vh-100 {
   min-height: 100vh;
