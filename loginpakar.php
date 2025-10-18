@@ -21,14 +21,15 @@
 
     <!-- CSS File -->
     <link href="css/style.css" rel="stylesheet"> <!-- Modern Custom Styling -->
+    <link href="css/loginpakar.css" rel="stylesheet">
 
 
 </head>
 
-<body>
+<body class="login-page">
 
-    <div class="container d-flex justify-content-center align-items-center min-vh-100">
-        <form class="form-login-modern bg-white p-4 p-md-5 rounded-3 shadow-lg" action="backend/proseslogin.php" method="POST">
+    <div class="container login-container d-flex justify-content-center align-items-center min-vh-100">
+        <form class="form-login-modern login-card bg-white p-4 p-md-5 rounded-3 shadow-lg" action="backend/proseslogin.php" method="POST">
             <a href="index.php">
                 <img class="mb-4" src="image/icon.png" alt="" width="72" height="72">
             </a>
@@ -44,9 +45,9 @@
                 <label for="inputPassword">Password</label>
             </div>
 
-            <button class=" w-100 btn btn-lg btn-primary" type="submit">Sign in</button>
+            <button class="w-100 btn-signin btn btn-lg btn-primary" type="submit">Sign in</button>
 
-            <a href="index.php" class="w-100 btn btn-lg btn-secondary mt-2" style="padding-top: 5px;">Kembali ke Beranda</a>
+            <a href="index.php" class="w-100 btn-back btn btn-lg btn-secondary mt-2" style="padding-top: 5px;">Kembali ke Beranda</a>
             <p class="mt-4 mb-3 text-muted text-center">&copy; 2025 FindPath</p>
         </form>
     </div>
